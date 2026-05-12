@@ -13,4 +13,16 @@ The idea is to create a centralized knowledge base specifically for the MP&A tea
 <img width="646" height="359" alt="image" src="https://github.com/user-attachments/assets/477e0827-ace8-4e06-9376-ffd03ff349d0" />
 
 
+### Tools and Technique Used
+
+<img width="756" height="254" alt="image" src="https://github.com/user-attachments/assets/40046cf2-55d0-48c6-8839-1ab00ede7c57" />
+
+### Demo
+
+<img width="572" height="423" alt="image" src="https://github.com/user-attachments/assets/122b7983-685f-4e6a-9b75-de79402d10c9" />
+
+
+
+
+
 
